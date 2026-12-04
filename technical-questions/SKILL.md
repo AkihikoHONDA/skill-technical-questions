@@ -6,7 +6,6 @@ description: >-
   良い点は全体で一度だけ添え、各問には短い発言文と、分類・意図・回答で分かることを付ける。
   Use for presentation Q&A preparation, technical discussion questions, and research review questions.
 argument-hint: '[資料のパス] [場=自動] [目的=自動] [件数=5] [配慮=慎重] [質問言語=日本語] [前置き=全体で1回] [出力=標準]'
-disable-model-invocation: true
 metadata:
   version: '1.3.0'
 ---
